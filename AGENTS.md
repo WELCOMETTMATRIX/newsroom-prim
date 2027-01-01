@@ -45,3 +45,7 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## Architecture
+- Use TanStack Start file routes with server functions for fixed PRISM provider requests so the website can render source-attributed live content without app-owned storage.
+- Keep news parsing and keyword filtering in client-safe helpers so the same rules can be tested independently.
